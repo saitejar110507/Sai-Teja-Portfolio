@@ -53,7 +53,8 @@ $('#form').addEventListener('submit', async e => {
   button.disabled = false;
 });
 
-$('#year').textContent = new Date().getFullYear();
+//This block func displays current year in portfolio
+//$('#year').textContent = new Date().getFullYear();
 
 // Fade sections in once
 if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
